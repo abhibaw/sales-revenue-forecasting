@@ -41,7 +41,6 @@ This project builds a complete **Time Series Forecasting pipeline** that:
 | **RMSE** | $18401.74 | $20510.07 |
 | **MAE** | $15367.50 | $17304.99 |
 | **R² Score** | 0.3336 | 0.1722 |
-| **🏆 Winner** | ← fill after running | ← fill after running |
 
 
 **Business Impact:**
@@ -299,9 +298,6 @@ jupyter notebook
 | 4th | `04_prophet_model.ipynb` | ~3 minutes |
 | 5th | `05_model_evaluation.ipynb` | ~2 minutes |
 
-> ⚠️ Each notebook from `03` onwards is **fully self-contained**.
-> You can restart the kernel and run any notebook independently —
-> it loads from saved CSV files, not memory variables.
 
 ---
 
